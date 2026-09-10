@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.local.back_2026_2.Back20262ApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.133 s -- in com.local.back_2026_2.Back20262ApplicationTests
